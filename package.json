@@ -1,0 +1,32 @@
+{
+  "name": "ibooks-notes-exporter",
+  "version": "0.0.5",
+  "description": "Export your records from Apple iBooks",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "ibooks-notes-exporter": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ibooks",
+    "notes",
+    "export",
+    "apple",
+    "highlights"
+  ],
+  "author": "Andrey Korchak <me@akorchak.software>",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^9.0.0",
+    "commander": "^11.0.0",
+    "cli-table3": "^0.6.3",
+    "epub": "^1.2.0",
+    "jsdom": "^23.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
